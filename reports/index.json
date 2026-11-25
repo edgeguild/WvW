@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261125-135907-2ysg",
+      "title": "Cmdr Valkyrie",
+      "commanders": [
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "4CDA6F12-5C8C-E311-941E-AC162DAE5AD5",
+        "name": "Honestly Everyones Welcome",
+        "tag": "HEW"
+      },
+      "dateStart": "2026-11-25T00:59:07.000Z",
+      "dateEnd": "2026-11-25T01:32:19.590Z",
+      "dateLabel": "25/11/2026, 13:59:07 - 25/11/2026, 14:32:19",
+      "url": "https://edgeguild.github.io/WvW/?report=20261125-135907-2ysg",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261124-162719-cufd",
       "title": "Cmdr Valkyrie",
       "commanders": [
