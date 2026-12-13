@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261213-140516-07o1",
+      "title": "Cmdr Valkyrie",
+      "commanders": [
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "4CDA6F12-5C8C-E311-941E-AC162DAE5AD5",
+        "name": "Honestly Everyones Welcome",
+        "tag": "HEW"
+      },
+      "dateStart": "2026-12-13T01:05:16.000Z",
+      "dateEnd": "2026-12-13T02:11:01.040Z",
+      "dateLabel": "13/12/2026, 14:05:16 - 13/12/2026, 15:11:01",
+      "url": "https://edgeguild.github.io/WvW/?report=20261213-140516-07o1",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 21,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 1,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261212-155337-usd4",
       "title": "Cmdr Valkyrie",
       "commanders": [
