@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261214-151150-0dqr",
+      "title": "Cmdr Valkyrie",
+      "commanders": [
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "818635DD-B361-4EAA-9BD4-86563CA91BF0",
+        "name": "Sharpened In The Mist",
+        "tag": "EDGE"
+      },
+      "dateStart": "2026-12-14T02:11:50.000Z",
+      "dateEnd": "2026-12-14T03:01:59.925Z",
+      "dateLabel": "14/12/2026, 15:11:50 - 14/12/2026, 16:01:59",
+      "url": "https://edgeguild.github.io/WvW/?report=20261214-151150-0dqr",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0.8780487804878049,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 33,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 3,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261213-140516-07o1",
       "title": "Cmdr Valkyrie",
       "commanders": [
