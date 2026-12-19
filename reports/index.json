@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-233814-i214",
+      "title": "Carvista",
+      "commanders": [
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-19T10:38:14.000Z",
+      "dateEnd": "2026-12-19T12:04:25.112Z",
+      "dateLabel": "19/12/2026, 23:38:14 - 20/12/2026, 01:04:25",
+      "url": "https://edgeguild.github.io/WvW/?report=20261219-233814-i214",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 23,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261219-172907-hmnb",
       "title": "Cmdr Valkyrie",
       "commanders": [
