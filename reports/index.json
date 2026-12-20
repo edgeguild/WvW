@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261220-194035-lh4a",
+      "title": "H O L L O W S",
+      "commanders": [
+        "H O L L O W S"
+      ],
+      "guild": {
+        "id": "AE8CDF7B-9579-E911-81A8-E944283D67C1",
+        "name": "Secret Castle",
+        "tag": "HOME"
+      },
+      "dateStart": "2026-12-20T06:40:35.000Z",
+      "dateEnd": "2026-12-20T08:05:04.535Z",
+      "dateLabel": "20/12/2026, 19:40:35 - 20/12/2026, 21:05:04",
+      "url": "https://edgeguild.github.io/WvW/?report=20261220-194035-lh4a",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0.5,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 3,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261220-230025-rsy6",
       "title": "Carvis Onachrono",
       "commanders": [
