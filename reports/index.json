@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-230025-rsy6",
+      "title": "Carvis Onachrono",
+      "commanders": [
+        "Carvis Onachrono"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-20T10:00:25.000Z",
+      "dateEnd": "2026-12-20T10:33:57.617Z",
+      "dateLabel": "20/12/2026, 23:00:25 - 20/12/2026, 23:33:57",
+      "url": "https://edgeguild.github.io/WvW/?report=20261220-230025-rsy6",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261220-160407-ygmp",
       "title": "Cmdr Valkyrie",
       "commanders": [
