@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261229-160620-ee50",
+      "title": "Cmdr Valkyrie",
+      "commanders": [
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "4E8B2FE5-044F-F011-81AC-95DFE50946EB",
+        "name": "One Moar",
+        "tag": "FITE"
+      },
+      "dateStart": "2026-12-29T03:06:20.000Z",
+      "dateEnd": "2026-12-29T04:19:00.586Z",
+      "dateLabel": "29/12/2026, 16:06:20 - 29/12/2026, 17:19:00",
+      "url": "https://edgeguild.github.io/WvW/?report=20261229-160620-ee50",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 26,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 25,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 9,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261228-161201-f5gf",
       "title": "Cmdr Valkyrie",
       "commanders": [
