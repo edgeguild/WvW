@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261231-160650-26rt",
+      "title": "Battle Beast Pain, Cmdr Valkyrie",
+      "commanders": [
+        "Battle Beast Pain",
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-31T03:06:50.000Z",
+      "dateEnd": "2026-12-31T03:53:48.543Z",
+      "dateLabel": "31/12/2026, 16:06:50 - 31/12/2026, 16:53:48",
+      "url": "https://edgeguild.github.io/WvW/?report=20261231-160650-26rt",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 0.0603448275862069,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 109,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 7,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 34
+      }
+    },
+    {
       "id": "20261230-162932-kzw2",
       "title": "Cmdr Valkyrie",
       "commanders": [
