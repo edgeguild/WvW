@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20270102-151349-iqkc",
+      "title": "Cmdr Valkyrie",
+      "commanders": [
+        "Cmdr Valkyrie"
+      ],
+      "guild": {
+        "id": "818635DD-B361-4EAA-9BD4-86563CA91BF0",
+        "name": "Sharpened In The Mist",
+        "tag": "EDGE"
+      },
+      "dateStart": "2027-01-02T02:13:49.000Z",
+      "dateEnd": "2027-01-02T03:05:33.306Z",
+      "dateLabel": "02/01/2027, 15:13:49 - 02/01/2027, 16:05:33",
+      "url": "https://edgeguild.github.io/WvW/?report=20270102-151349-iqkc",
+      "publishedBy": "edgeguild",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 36,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 17,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 6,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20270101-163125-g0zj",
       "title": "Cmdr Valkyrie, Fiery Clapps",
       "commanders": [
